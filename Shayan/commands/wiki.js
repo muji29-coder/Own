@@ -2,7 +2,7 @@ module.exports.config = {
 	name: "wiki",
 	version: "1.0.1",
 	hasPermssion: 0,
-	credits: "𝐓𝐚𝐲𝐲𝐚𝐛",
+	credits: "𝐒𝐡𝐚𝐲𝐚𝐧 𝐁𝐮𝐓𝐭",
 	description: "Find all the information you need through Wikipedia",
 	commandCategory: "study",
 	usages: "[en] [information needed search]",

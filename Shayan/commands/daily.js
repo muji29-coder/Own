@@ -2,7 +2,7 @@ module.exports.config = {
 	name: "daily",
 	version: "1.0.2",
 	hasPermssion: 0,
-	credits: "𝐓𝐚𝐲𝐲𝐚𝐛",
+	credits: "𝐒𝐡𝐚𝐲𝐚𝐧 𝐁𝐮𝐓𝐭",
 	description: "Get 19011310000 coins every day!",
 	commandCategory: "economy",
     cooldowns: 5,

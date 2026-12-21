@@ -4,7 +4,7 @@ module.exports.config = {
 	name: "groupimage",
 	version: "1.0.0", 
 	hasPermssion: 0,
-	credits: "𝐓𝐚𝐲𝐲𝐚𝐛",
+	credits: "𝐒𝐡𝐚𝐲𝐚𝐧 𝐁𝐮𝐓𝐭",
 	description: "Change your group image",
 	commandCategory: "Box", 
 	usages: "groupimage", 

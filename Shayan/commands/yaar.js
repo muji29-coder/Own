@@ -2,7 +2,7 @@ module.exports.config = {
   name: "yaar",
   version: "7.3.1",
   hasPermssion: 0,
-  credits: " Tayyab", 
+  credits: " Shayan BuTt", 
   description: "Get Pair From Mention",
   commandCategory: "png",
   usages: "[@mention]",

@@ -2,7 +2,7 @@ module.exports.config = {
 	name: "translate",
 	version: "1.0.1",
 	hasPermssion: 0,
-	credits: "𝐓𝐚𝐲𝐲𝐚𝐛",
+	credits: "𝐒𝐡𝐚𝐲𝐚𝐧 𝐁𝐮𝐓𝐭",
 	description: "Text translation",
 	commandCategory: "media",
 	usages: "[en/ko/hi/vi] [Text]",

@@ -4,7 +4,7 @@ module.exports.config = {
   name: "iss",
   version: "1.0.0",
   hasPermssion: 0,
-  credits: "𝐓𝐚𝐲𝐲𝐚𝐛",
+  credits: "𝐒𝐡𝐚𝐲𝐚𝐧 𝐁𝐮𝐓𝐭",
   description: "See the coordinates that the spacecraft is in Lac",
   commandCategory: "Tool",
   usages: "iss",
