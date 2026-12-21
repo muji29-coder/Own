@@ -2,7 +2,7 @@ module.exports.config = {
 	name: "kick",
 	version: "1.0.1", 
 	hasPermssion: 1,
-	credits: "𝐓𝐚𝐲𝐲𝐮𝐛",
+	credits: "𝐓𝐚𝐲𝐲𝐚𝐛",
   description: "the person you need to remove from the group by tag",
 	commandCategory: "System", 
 	usages: "[tag]", 

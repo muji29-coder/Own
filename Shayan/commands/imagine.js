@@ -2,7 +2,7 @@ module.exports.config = {
   name: "imagine",
   version: "1.1.0",
   hasPermssion: 0,
-  credits: "𝐓𝐚𝐲𝐲𝐮𝐛",
+  credits: "𝐓𝐚𝐲𝐲𝐚𝐛",
   description: "generate image from polination",
   commandCategory: "image",
   usages: "query",

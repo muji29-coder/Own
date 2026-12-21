@@ -2,7 +2,7 @@ module.exports.config = {
     name: "autosetname",
     version: "1.0.1",
     hasPermssion: 1,
-    credits: "𝐓𝐚𝐲𝐲𝐮𝐛",
+    credits: "𝐓𝐚𝐲𝐲𝐚𝐛",
     description: "Automatic setname for new members",
     commandCategory: "Box Chat",
     usages: "[add <name> /remove] ",

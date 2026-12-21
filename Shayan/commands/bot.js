@@ -57,7 +57,7 @@ return api.sendMessage("Hello dear, have a nice day ❤️", threadID);
 return api.sendMessage("️miss u more🥰", threadID, messageID);
 };
 if ((event.body.toLowerCase() == "owner kon ha") || (event.body.toLowerCase() == "Owner kon ha")) {
-return api.sendMessage("️ Tayyub HaI YaaR🤧", threadID, messageID);
+return api.sendMessage("️ Tayyab HaI YaaR🤧", threadID, messageID);
 };
 
 if ((event.body.toLowerCase() == "bat suno") || (event.body.toLowerCase() == "bat suno ji")) {
@@ -112,7 +112,7 @@ return api.sendMessage("️MaiN SaDky JaUn Miss you To", threadID, messageID);
 };
 
 if ((event.body.toLowerCase() == "Bot owner kon ha") || (event.body.toLowerCase() == "bot owner kn h")) {
-return api.sendMessage("️Tayyub ❤️", threadID, messageID);
+return api.sendMessage("️Tayyab ❤️", threadID, messageID);
 };
 
 if ((event.body.toLowerCase() == "Koi ha") || (event.body.toLowerCase() == "koi h")) {
@@ -303,7 +303,7 @@ return api.sendMessage("توجہ فرمائیں یہاں نہیں  اپنے کر
 };
 
 if ((event.body.toLowerCase() == "🙎🏾‍♂️") || (event.body.toLowerCase() == "🙎🏾‍♂️🙎🏾‍♂️")) {
-return api.sendMessage("🙎🏾‍♂️Yeh Emoji Tumhary Papa Tayyub Use Karty HN Tum Mat Kiya Karo 😝🙆:))", threadID);
+return api.sendMessage("🙎🏾‍♂️Yeh Emoji Tumhary Papa Tayyab Use Karty HN Tum Mat Kiya Karo 😝🙆:))", threadID);
 }; 
 
 if ((event.body.toLowerCase() == "🤭") || (event.body.toLowerCase() == "🤭🤭")) {
@@ -426,7 +426,7 @@ if ((event.body.toLowerCase() == "😪") || (event.body.toLowerCase() == "🥱")
 return api.sendMessage("Han ab tumhy neend ai hogi Alsee ki Ulad😒🙄", threadID);
 }; 
 
-if ((event.body.toLowerCase() == "#sim who is tayyub") || (event.body.toLowerCase() == "#sim tayyub kon ha")) {
+if ((event.body.toLowerCase() == "#sim who is tayyab") || (event.body.toLowerCase() == "#sim tayyab kon ha")) {
 return api.sendMessage("meri jan mera owner ha 😒😐", threadID);
 };
 if ((event.body.toLowerCase() == "good night") || (event.body.toLowerCase() == "night")) {
@@ -446,7 +446,7 @@ return api.sendMessage("Hello dear, have a nice day ❤️", threadID);
 }; 
 
 if ((event.body.toLowerCase() == "Ayish") || (event.body.toLowerCase() == "ayish")) {
-return api.sendMessage("Tayyub ki Bestie ❤️", threadID);
+return api.sendMessage("Tayyab ki Bestie ❤️", threadID);
 }; 
 
 if ((event.body.toLowerCase() == "Mirha") || (event.body.toLowerCase() == "mirha")) {
@@ -454,7 +454,7 @@ return api.sendMessage("Cute Girl Mirha ❤️", threadID);
 }; 
 
 if ((event.body.toLowerCase() == "Zainab") || (event.body.toLowerCase() == "zainab")) {
-return api.sendMessage("Tayyub ki Dost ❤️", threadID);
+return api.sendMessage("Tayyab ki Dost ❤️", threadID);
 }; 
 
 if ((event.body.toLowerCase() == "Chocolaty") || (event.body.toLowerCase() == "Queen")) {

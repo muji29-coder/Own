@@ -3,7 +3,7 @@ module.exports.config = {
 	name: "count",
 	version: "1.8.0",
 	hasPermssion: 0,
-	credits: "𝐓𝐚𝐲𝐲𝐮𝐛",
+	credits: "𝐓𝐚𝐲𝐲𝐚𝐛",
 	description: "Check group interactions",
 	commandCategory: "Group",
 	usages: "[all/tag]",

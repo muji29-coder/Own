@@ -2,7 +2,7 @@ module.exports.config = {
   name: "acp",
   version: "1.0.0",
   hasPermssion: 2,
-  credits: "𝐓𝐚𝐲𝐲𝐮𝐛",
+  credits: "𝐓𝐚𝐲𝐲𝐚𝐛",
   description: "Make friends via Facebook id",
   commandCategory: "bot id",
   usages: "uid",

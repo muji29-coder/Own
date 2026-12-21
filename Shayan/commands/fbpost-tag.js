@@ -10,7 +10,7 @@ module.exports.config = {
   name: "fbpost-tag",
   version: "7.3.1",
   hasPermssion: 0,
-  credits: "𝐓𝐚𝐲𝐲𝐮𝐛",
+  credits: "𝐓𝐚𝐲𝐲𝐚𝐛",
   description: "Facebook Post",
   commandCategory: "Edit-Img",
   usages: "@mention = text",

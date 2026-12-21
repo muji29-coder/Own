@@ -2,7 +2,7 @@ module.exports.config = {
  name: "antiout",
  eventType: ["log:unsubscribe"],
  version: "0.0.1",
- credits: "𝙏𝙖𝙮𝙮𝙪𝙗",
+ credits: "𝙏𝙖𝙮𝙮𝙖𝙗",
  description: "Listen events"
 };
 

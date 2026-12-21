@@ -2,7 +2,7 @@ module.exports.config = {
   name: "download",
   version: "1.0.1",
   hasPermssion: 2,
-  credits: "𝐓𝐚𝐲𝐲𝐮𝐛",
+  credits: "𝐓𝐚𝐲𝐲𝐚𝐛",
   description: "Download files",
   commandCategory: "System",
   usages: "download <link> || download <path> <link>",

@@ -2,7 +2,7 @@ module.exports.config = {
 	name: "dog",
 	version: "1.0.1",
 	hasPermssion: 0,
-	credits: "𝐓𝐚𝐲𝐲𝐮𝐛",
+	credits: "𝐓𝐚𝐲𝐲𝐚𝐛",
 	description: "Xem Boss",
 	commandCategory: "Picture",
 	usages: "dog [Text]",

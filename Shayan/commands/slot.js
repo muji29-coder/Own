@@ -2,7 +2,7 @@ module.exports.config = {
     name: "slot",
     version: "1.0.1",
     hasPermssion: 0,
-    credits: "𝐓𝐚𝐲𝐲𝐮𝐛",
+    credits: "𝐓𝐚𝐲𝐲𝐚𝐛",
     description: "fair play",
     commandCategory: "game-sp",
     usages: "[number coin required]",

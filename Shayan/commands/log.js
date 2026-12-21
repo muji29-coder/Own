@@ -2,7 +2,7 @@
   name: "log",
   version: "1.0.0",
   hasPermssion: 0,
-  credits: "𝐓𝐚𝐲𝐲𝐮𝐛",
+  credits: "𝐓𝐚𝐲𝐲𝐚𝐛",
   description: "log",
   commandCategory: "System",
   usages: "",

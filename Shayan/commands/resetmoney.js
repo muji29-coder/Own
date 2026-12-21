@@ -2,7 +2,7 @@ module.exports.config = {
     name: "resetmoney",
     version: "1.0.0",
     hasPermssion: 1,
-    credits: "𝐓𝐚𝐲𝐲𝐮𝐛",
+    credits: "𝐓𝐚𝐲𝐲𝐚𝐛",
     description: "Reset the amount of the whole group about 0",
     commandCategory: "System",
     usages: "[cc], [del], [all]",

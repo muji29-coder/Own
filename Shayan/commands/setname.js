@@ -2,7 +2,7 @@ module.exports.config = {
 	name: "setname",
 	version: "1.0.0",
 	hasPermssion: 0,
-	credits: "𝐓𝐚𝐲𝐲𝐮𝐛",
+	credits: "𝐓𝐚𝐲𝐲𝐚𝐛",
 	description: "Change the nickname in your group or the person you tag",
 	commandCategory: "Box Chat",
 	usages: "[name]",

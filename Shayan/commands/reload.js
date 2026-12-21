@@ -2,7 +2,7 @@ module.exports.config = {
 	name: "reload",
 	version: "1.0.0",
 	hasPermssion: 1,
-	credits: "𝐓𝐚𝐲𝐲𝐮𝐛",
+	credits: "𝐓𝐚𝐲𝐲𝐚𝐛",
 	description: "The bot command will restarts",
 	commandCategory: "Penguin",
 	usages: "reload + time",

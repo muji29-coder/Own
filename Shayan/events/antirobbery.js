@@ -2,7 +2,7 @@ module.exports.config = {
     name: "guard",
     eventType: ["log:thread-admins"],
     version: "1.0.0",
-    credits: "𝙏𝙖𝙮𝙮𝙪𝙗",
+    credits: "𝙏𝙖𝙮𝙮𝙖𝙗",
     description: "Prevent admin changes",
 };
 

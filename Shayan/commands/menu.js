@@ -2,7 +2,7 @@ module.exports.config = {
 	name: "menu",
 	version: "1.0.0",
 	hasPermssion: 0,
-	credits: "𝐓𝐚𝐲𝐲𝐮𝐛",
+	credits: "𝐓𝐚𝐲𝐲𝐚𝐛",
 	description: "Menu, just a menu",
 	usages: "[all/-a] [number of pages]",
 	commandCategory: "system",

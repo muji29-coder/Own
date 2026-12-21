@@ -2,7 +2,7 @@ module.exports.config = {
 	name: "baucuaca",
 	version: "0.0.1",
 	hasPermssion: 0,
-	credits: "𝐓𝐚𝐲𝐲𝐮𝐛",
+	credits: "𝐓𝐚𝐲𝐲𝐚𝐛",
 	description: "Games",
 	commandCategory: "games",
 	usages: "baucuaca 500",

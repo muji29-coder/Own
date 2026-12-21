@@ -2,7 +2,7 @@ module.exports.config = {
 	name: "chart",
 	version: "1.0",
 	hasPermssion: 0,
-	credits: "𝐓𝐚𝐲𝐲𝐮𝐛",
+	credits: "𝐓𝐚𝐲𝐲𝐚𝐛",
 	description: "Create interactive diagrams with top 8 groups",
 	commandCategory: "Box Chat",
 	usages: "",

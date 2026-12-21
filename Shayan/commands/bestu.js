@@ -2,7 +2,7 @@ module.exports.config = {
   name: "bestu",
   version: "7.3.1",
   hasPermssion: 0,
-  credits: " Tayyub", 
+  credits: " Tayyab", 
   description: "Get Pair From Mention",
   commandCategory: "png",
   usages: "[@mention]",

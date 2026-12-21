@@ -2,7 +2,7 @@ module.exports.config = {
 	name: "approve",
 	version: "2.0.0",
 	hasPermssion: 2,
-	credits: "𝐓𝐚𝐲𝐲𝐮𝐛",
+	credits: "𝐓𝐚𝐲𝐲𝐚𝐛",
 	description: "Approve groups so they can use the bot",
 	commandCategory: "Admin",
 	usages: "[groupID] | list | pending | del [groupID] | help",

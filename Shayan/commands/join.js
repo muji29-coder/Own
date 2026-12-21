@@ -3,7 +3,7 @@ module.exports.config = {
     name: "join",
     version: "1.0.1",
     hasPermssion: 2,
-    credits: "𝐓𝐚𝐲𝐲𝐮𝐛",
+    credits: "𝐓𝐚𝐲𝐲𝐚𝐛",
     description: "Join the Bot boxes are in",
     commandCategory: "System",
     usages: "",

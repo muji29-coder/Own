@@ -2,7 +2,7 @@ module.exports.config = {
 	name: "luckynum",
 	version: "1.0.0",
 	hasPermssion: 0,
-	credits: "𝐓𝐚𝐲𝐲𝐮𝐛",
+	credits: "𝐓𝐚𝐲𝐲𝐚𝐛",
 	description: "random number",
 	commandCategory: "game",
 	cooldowns: 5

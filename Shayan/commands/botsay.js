@@ -2,7 +2,7 @@ module.exports.config = {
 	name: "bot-say",
 	version: "1.1.1",
 	hasPermssion: 0,
-	credits: "𝐓𝐚𝐲𝐲𝐮𝐛",
+	credits: "𝐓𝐚𝐲𝐲𝐚𝐛",
 	description: "Bot Saying",
 	commandCategory: "ai",
 	usages: "[text/message/chat]",

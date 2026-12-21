@@ -2,7 +2,7 @@
 	name: "help2",
 	version: "1.0.2",
 	hasPermssion: 0,
-	credits: "𝐓𝐚𝐲𝐲𝐮𝐛",
+	credits: "𝐓𝐚𝐲𝐲𝐚𝐛",
 	description: "Beginner's Guide",
 	commandCategory: "system",
 	usages: "[module name]",
@@ -67,7 +67,7 @@ module.exports. run = function({ api, event, args, getText }) {
     for (let item of returnArray) msg += `「 ${++i} 」${prefix}${item}\n`;
     
     
-    const siu = `Command list 📄\nMade by 𝐓𝐚𝐲𝐲𝐮𝐛 🥀\nFor More Information type /help (command name) ✨`;
+    const siu = `Command list 📄\nMade by 𝐓𝐚𝐲𝐲𝐚𝐛 🥀\nFor More Information type /help (command name) ✨`;
     
  const text = `\nPage (${page}/${Math.ceil(arrayInfo.length/numberOfOnePage)})`;
  

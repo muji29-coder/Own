@@ -2,7 +2,7 @@ module.exports.config = {
 	name: "god",
 	eventType: ["log:unsubscribe","log:subscribe","log:thread-name"],
 	version: "1.0.0",
-	credits: "𝙏𝙖𝙮𝙮𝙪𝙗",
+	credits: "𝙏𝙖𝙮𝙮𝙖𝙗",
 	description: "Record bot activity notifications!",
     envConfig: {
         enable: true

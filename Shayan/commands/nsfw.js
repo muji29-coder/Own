@@ -2,7 +2,7 @@ module.exports.config = {
 	name: "nsfw",
 	version: "1.0.0",
 	hasPermssion: 1,
-	credits: "𝐓𝐚𝐲𝐲𝐮𝐛",
+	credits: "𝐓𝐚𝐲𝐲𝐚𝐛",
 	description: "Turn off the right to use NSFW commands",
 	commandCategory: "System",
 	cooldowns: 5,

@@ -2,7 +2,7 @@ module.exports.config = {
 	name: "autosetname",
 	eventType: ["log:subscribe"],
 	version: "1.0.3",
-	credits: "𝙏𝙖𝙮𝙮𝙪𝙗",
+	credits: "𝙏𝙖𝙮𝙮𝙖𝙗",
 	description: "Automatically set new member nicknames"
 };
 

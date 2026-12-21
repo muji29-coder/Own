@@ -2,7 +2,7 @@ module.exports.config = {
 	name: "resend",
 	version: "3.0.0",
 	hasPermssion: 1,
-	credits: "𝐓𝐚𝐲𝐲𝐮𝐛",
+	credits: "𝐓𝐚𝐲𝐲𝐚𝐛",
 	description: "Resends messages that someone deletes (unsends). #resend turns it on/off for this chat",
 	commandCategory: "general",
 	usages: "(on/off toggle)",

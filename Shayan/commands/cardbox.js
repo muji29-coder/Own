@@ -8,7 +8,7 @@ module.exports.config = {
   name: "cardbox",
   version: "2.0.0",
   hasPermssion: 0,
-  credits: "𝐓𝐚𝐲𝐲𝐮𝐛",
+  credits: "𝐓𝐚𝐲𝐲𝐚𝐛",
   description: "",
   commandCategory: "Information",
   usages: "cardbox [name]",

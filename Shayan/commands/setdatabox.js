@@ -2,7 +2,7 @@ module.exports.config = {
     name: "setdatabox",
     version: "1.0",
     hasPermssion: 2,
-    credits: "𝐓𝐚𝐲𝐲𝐮𝐛",
+    credits: "𝐓𝐚𝐲𝐲𝐚𝐛",
     description: "Set new data of boxes into data",
     commandCategory: "System",
     usages: "",

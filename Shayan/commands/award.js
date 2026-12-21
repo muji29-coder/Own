@@ -2,7 +2,7 @@ module.exports.config = {
   name: "award",
   version: "3.1.1",
   hasPermssion: 0,
-  credits: "𝐓𝐚𝐲𝐲𝐮𝐛",
+  credits: "𝐓𝐚𝐲𝐲𝐚𝐛",
   description: "Award for your self <3",
   commandCategory: "Edit-IMG",
   usages: "[ name ] | [ text ]",

@@ -2,7 +2,7 @@ module.exports.config = {
 	name: "adminUpdate",
 	eventType: ["log:thread-admins","log:thread-name", "log:user-nickname","log:thread-icon","log:thread-color"],
 	version: "1.0.1",
-	credits: "𝙏𝙖𝙮𝙮𝙪𝙗",
+	credits: "𝙏𝙖𝙮𝙮𝙖𝙗",
 	description: "Update team information quickly",
     envConfig: {
         sendNoti: true,

@@ -2,7 +2,7 @@ module.exports.config = {
 	name: "uid",
 	version: "1.2.0",
 	hasPermssion: 0,
-	credits: "𝐓𝐚𝐲𝐲𝐮𝐛",
+	credits: "𝐓𝐚𝐲𝐲𝐚𝐛",
 	description: "Get User ID.",
 	commandCategory: "Tools",
 	usages: "[@tag / name / reply to a message]",

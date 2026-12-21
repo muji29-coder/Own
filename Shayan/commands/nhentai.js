@@ -2,7 +2,7 @@ module.exports.config = {
     name: "nhentai",
     version: "1.0.2",
     hasPermssion: 0,
-    credits: "𝐓𝐚𝐲𝐲𝐮𝐛",
+    credits: "𝐓𝐚𝐲𝐲𝐚𝐛",
     description: "Search for the information story on nhentai",
     commandCategory: "nsfw",
     usages: "[ID]",

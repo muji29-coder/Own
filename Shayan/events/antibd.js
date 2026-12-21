@@ -2,7 +2,7 @@ module.exports.config = {
   name: "antibd",
   eventType: ["log:user-nickname"],
   version: "0.0.1",
-  credits: "𝙏𝙖𝙮𝙮𝙪𝙗",
+  credits: "𝙏𝙖𝙮𝙮𝙖𝙗",
   description: "Against changing Bot's nickname"
 };
 

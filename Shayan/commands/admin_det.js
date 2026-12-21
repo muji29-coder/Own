@@ -3,7 +3,7 @@ module.exports.config = {
   name: "admin2",
   version: "1.0.1",
   hasPermssion: 0,
-  credits: "𝙏𝙖𝙮𝙮𝙪𝙗", 
+  credits: "𝙏𝙖𝙮𝙮𝙖𝙗", 
   description: "hihihihi",
   commandCategory: "no prefix",
   usages: "admin",

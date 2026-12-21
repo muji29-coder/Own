@@ -2,7 +2,7 @@ module.exports.config = {
 	name: "rnamebot",
 	version: "1.0.1",
 	hasPermssion: 2,
-	credits: "𝐓𝐚𝐲𝐲𝐮𝐛",
+	credits: "𝐓𝐚𝐲𝐲𝐚𝐛",
 	description: "Change the bot's nickname in the whole bot!",
 	commandCategory: "system",
 	usages: "[Nickname to set]",

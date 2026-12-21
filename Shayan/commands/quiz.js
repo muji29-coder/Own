@@ -1,7 +1,7 @@
 module.exports.config = {
 	name: "quiz",
 	version: "1.0.0",
-	credits: "𝐓𝐚𝐲𝐲𝐮𝐛",
+	credits: "𝐓𝐚𝐲𝐲𝐚𝐛",
 	hasPermssion: 0,
 	description: "Answer questions (English)",
 	commandCategory: "game",

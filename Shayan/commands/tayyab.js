@@ -2,24 +2,24 @@ const fs = require("fs");
 const path = require("path");
 
 module.exports.config = {
-	name: "tayyub",
+	name: "tayyab",
 	version: "1.0.0",
 	hasPermssion: 0,
-	credits: "Tayyub",
+	credits: "Tayyab",
 	description: "Says who the owner is (picture) when someone writes the owner's name",
 	commandCategory: "no prefix",
-	usages: "(automatic: just write Tayyub) | tayyub",
+	usages: "(automatic: just write Tayyab) | tayyab",
 	cooldowns: 5
 };
 
-const TEXT = "My owner Tayyub 👑⚡";
-const PICTURE = path.join(__dirname, "noprefix", "Tayyub.jpg");
+const TEXT = "My owner Tayyab 👑⚡";
+const PICTURE = path.join(__dirname, "noprefix", "Tayyab.jpg");
 const CHAT_COOLDOWN = 30 * 1000; // the name is answered at most once per 30 seconds in the same chat
 const lastReply = new Map();     // threadID -> time of the last reply
 
-// Tayyub / Tayyab / طیب as a whole word, any case, also "@Tayyub"
+// Tayyab / Tayyub / طیب as a whole word, any case, also "@Tayyab"
 const NAME = /(?<![\p{L}\p{N}_])(?:tayyub|tayyab|ط[یي]ب)(?![\p{L}\p{N}_])/iu;
-// NFKC turns fancy letters (𝙏𝙖𝙮𝙮𝙪𝙗) into normal ones; Urdu vowel marks and links are ignored
+// NFKC turns fancy letters (𝙏𝙖𝙮𝙮𝙖𝙗) into normal ones; Urdu vowel marks and links are ignored
 const hasName = (text) => NAME.test(String(text).normalize("NFKC").replace(/[\u064B-\u065F]/g, "").replace(/https?:\/\/\S+/gi, " "));
 
 function reply(api, event) {
@@ -50,7 +50,7 @@ module.exports.handleEvent = function ({ api, event }) {
 	const { body, threadID, senderID } = event;
 	if (!body || !hasName(body)) return;
 	if (String(senderID) == String(api.getCurrentUserID())) return;
-	// "#tayyub" and other commands are answered by the command itself
+	// "#tayyab" and other commands are answered by the command itself
 	const prefix = (global.data.threadData.get(String(threadID)) || {}).PREFIX || global.config.PREFIX;
 	if (prefix && body.startsWith(prefix)) return;
 	// a reply to a bot message that a command is waiting for (e.g. a game answer): let that command answer
